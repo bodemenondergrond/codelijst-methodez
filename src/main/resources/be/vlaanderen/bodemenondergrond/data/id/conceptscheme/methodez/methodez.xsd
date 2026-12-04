@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" targetNamespace="urn:be.vlaanderen.bodemenondergrond.data.id.graph:codelijst-methodez">
+  <xs:simpleType name="be.vlaanderen.bodemenondergrond.data.id.conceptscheme.methodez">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/afgeleid_van_topokaart" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/berekend_op_basis_van_hoogteverschil_met_maaiveld" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_100mx100m" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_25mx25m" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_5mx5m" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2_1mx1m" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2_5mx5m" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gedigitaliseerd_in_google_earth" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos_model_hbg03" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos_model_hbg18" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_statische_fasemeting" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/methode_onbekend" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/topografisch_ingemeten" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/totaalstation" />
+      <xs:enumeration value="https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/uit_dossier" />
+    </xs:restriction>
+  </xs:simpleType>
+</xs:schema>

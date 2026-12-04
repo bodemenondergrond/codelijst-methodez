@@ -1,0 +1,720 @@
+{
+    "@context": {
+        "provenance": {
+            "@id": "http://purl.org/dc/terms/provenance"
+        },
+        "collections": {
+            "@type": "@id",
+            "@reverse": "member"
+        },
+        "id": "@id",
+        "type": {
+            "@id": "@type",
+            "@type": "@id"
+        },
+        "source": {
+            "@id": "http://purl.org/dc/terms/source",
+            "@type": "@id"
+        },
+        "sparql-service-description-name": {
+            "@id": "http://www.w3.org/ns/sparql-service-description#name",
+            "@type": "@id"
+        },
+        "identifier": {
+            "@id": "http://purl.org/dc/terms/identifier",
+            "@type": "@id"
+        },
+        "hasVersion": {
+            "@id": "http://purl.org/dc/terms/hasVersion",
+            "@type": "@id"
+        },
+        "isVersionOf": {
+            "@id": "http://purl.org/dc/terms/isVersionOf",
+            "@type": "@id"
+        },
+        "label": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#label",
+            "@language": "nl"
+        },
+        "distribution": {
+            "@id": "http://www.w3.org/ns/dcat#distribution",
+            "@type": "@id"
+        },
+        "alternative": {
+            "@id": "http://purl.org/dc/terms/alternative",
+            "@language": "nl"
+        },
+        "description": {
+            "@id": "http://purl.org/dc/terms/description",
+            "@language": "nl"
+        },
+        "spatial": {
+            "@id": "http://purl.org/dc/terms/spatial",
+            "@type": "@id"
+        },
+        "page": {
+            "@id": "http://xmlns.com/foaf/0.1/page",
+            "@type": "@id"
+        },
+        "theme": {
+            "@id": "http://www.w3.org/ns/dcat#theme",
+            "@type": "@id"
+        },
+        "title": {
+            "@id": "http://purl.org/dc/terms/title",
+            "@language": "nl"
+        },
+        "landingPage": {
+            "@id": "http://www.w3.org/ns/dcat#landingPage",
+            "@type": "@id"
+        },
+        "rightsHolder": {
+            "@id": "http://purl.org/dc/terms/rightsHolder",
+            "@type": "@id"
+        },
+        "language": "http://publications.europa.eu/resource/authority/language/",
+        "accrualPeriodicity": {
+            "@id": "http://purl.org/dc/terms/accrualPeriodicity",
+            "@type": "@id"
+        },
+        "publisher": {
+            "@id": "http://purl.org/dc/terms/publisher",
+            "@type": "@id"
+        },
+        "dct.language": {
+            "@id": "http://purl.org/dc/terms/language",
+            "@type": "@id"
+        },
+        "contactPoint": {
+            "@id": "http://www.w3.org/ns/dcat#contactPoint",
+            "@type": "@id"
+        },
+        "temporal": {
+            "@id": "http://purl.org/dc/terms/temporal",
+            "@type": "@id"
+        },
+        "issued": {
+            "@id": "http://purl.org/dc/terms/issued",
+            "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+        },
+        "accessRights": {
+            "@id": "http://purl.org/dc/terms/accessRights",
+            "@type": "@id"
+        },
+        "license": {
+            "@id": "http://purl.org/dc/terms/license",
+            "@type": "@id"
+        },
+        "accessURL": {
+            "@id": "http://www.w3.org/ns/dcat#accessURL",
+            "@type": "@id"
+        },
+        "compressFormat": {
+            "@id": "http://www.w3.org/ns/dcat#compressFormat",
+            "@type": "@id"
+        },
+        "downloadURL": {
+            "@id": "http://www.w3.org/ns/dcat#downloadURL",
+            "@type": "@id"
+        },
+        "mediaType": {
+            "@id": "http://www.w3.org/ns/dcat#mediaType",
+            "@type": "@id"
+        },
+        "format": {
+            "@id": "http://purl.org/dc/terms/format",
+            "@type": "@id"
+        },
+        "versionInfo": {
+            "@id": "http://spdx.org/rdf/terms#versionInfo"
+        },
+        "packageName": {
+            "@id": "http://spdx.org/rdf/terms#packageName"
+        },
+        "packageFileName": {
+            "@id": "http://spdx.org/rdf/terms#packageFileName"
+        },
+        "downloadLocation": {
+            "@id": "http://spdx.org/rdf/terms#downloadLocation",
+            "@type": "@id"
+        },
+        "relationshipType_packageOf": {
+            "@id": "http://spdx.org/rdf/terms#relationshipType_packageOf",
+            "@type": "@id"
+        },
+        "availableGraphs": {
+            "@id": "http://www.w3.org/ns/sparql-service-description#availableGraphs",
+            "@type": "@id"
+        },
+        "resultFormat": {
+            "@id": "http://www.w3.org/ns/sparql-service-description#resultFormat",
+            "@type": "@id"
+        },
+        "feature": {
+            "@id": "http://www.w3.org/ns/sparql-service-description#feature",
+            "@type": "@id"
+        },
+        "supportedLanguage": {
+            "@id": "http://www.w3.org/ns/sparql-service-description#supportedLanguage",
+            "@type": "@id"
+        },
+        "url": {
+            "@id": "http://www.w3.org/ns/sparql-service-description#url",
+            "@type": "@id"
+        },
+        "comment": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#comment",
+            "@language": "nl"
+        },
+        "defaultDataset": {
+            "@id": "http://www.w3.org/ns/sparql-service-description#defaultDataset",
+            "@type": "@id"
+        },
+        "endpoint": {
+            "@id": "http://www.w3.org/ns/sparql-service-description#endpoint",
+            "@type": "@id"
+        },
+        "namedGraph": {
+            "@id": "http://www.w3.org/ns/sparql-service-description#namedGraph",
+            "@type": "@id"
+        },
+        "homepage": {
+            "@id": "http://xmlns.com/foaf/0.1/homepage",
+            "@type": "@id"
+        },
+        "service": {
+            "@id": "http://www.w3.org/ns/dcat#service",
+            "@type": "@id"
+        },
+        "rootResource": {
+            "@id": "http://rdfs.org/ns/void#rootResource",
+            "@type": "@id"
+        },
+        "dataset": {
+            "@id": "http://www.w3.org/ns/dcat#dataset",
+            "@type": "@id"
+        },
+        "servesDataset": {
+            "@id": "http://www.w3.org/ns/dcat#servesDataset",
+            "@type": "@id"
+        },
+        "endpointDescription": {
+            "@id": "http://www.w3.org/ns/dcat#endpointDescription",
+            "@type": "@id"
+        },
+        "endpointURL": {
+            "@id": "http://www.w3.org/ns/dcat#endpointURL",
+            "@type": "@id"
+        },
+        "conformsTo": {
+            "@id": "http://purl.org/dc/terms/conformsTo",
+            "@type": "@id"
+        },
+        "dc.identifier": {
+            "@id": "http://purl.org/dc/elements/1.1/identifier"
+        },
+        "dc.language": {
+            "@id": "http://purl.org/dc/elements/1.1/language",
+            "@language": "nl"
+        },
+        "dc.source": {
+            "@id": "http://purl.org/dc/elements/1.1/source"
+        },
+        "version": {
+            "@id": "http://www.w3.org/2002/07/owl#versionInfo"
+        },
+        "name": {
+            "@id": "http://spdx.org/rdf/terms#name"
+        },
+        "seeAlso": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+            "@type": "@id"
+        },
+        "inScheme": {
+            "@id": "http://www.w3.org/2004/02/skos/core#inScheme",
+            "@type": "@id"
+        },
+        "topConceptOf": {
+            "@id": "http://www.w3.org/2004/02/skos/core#topConceptOf",
+            "@type": "@id"
+        },
+        "hasTopConcept": {
+            "@id": "http://www.w3.org/2004/02/skos/core#hasTopConcept",
+            "@type": "@id"
+        },
+        "uri": {
+            "@id": "@id",
+            "@type": "@id"
+        },
+        "prefLabel": {
+            "@id": "http://www.w3.org/2004/02/skos/core#prefLabel",
+            "@language": "nl"
+        },
+        "notation": {
+            "@id": "http://www.w3.org/2004/02/skos/core#notation"
+        },
+        "altLabel": {
+            "@id": "http://www.w3.org/2004/02/skos/core#altLabel",
+            "@language": "nl"
+        },
+        "note": {
+            "@id": "http://www.w3.org/2004/02/skos/core#note",
+            "@language": "nl"
+        },
+        "definition": {
+            "@id": "http://www.w3.org/2004/02/skos/core#definition",
+            "@language": "nl"
+        },
+        "member": {
+            "@id": "http://www.w3.org/2004/02/skos/core#member",
+            "@type": "@id"
+        },
+        "casNumber": {
+            "@id": "http://dbpedia.org/ontology/casNumber"
+        },
+        "references": {
+            "@id": "http://purl.org/dc/terms/references",
+            "@type": "@id"
+        },
+        "isReferencedBy": {
+            "@id": "http://purl.org/dc/terms/isReferencedBy",
+            "@type": "@id"
+        },
+        "relation": {
+            "@id": "http://purl.org/dc/terms/relation",
+            "@type": "@id"
+        },
+        "graph": {
+            "@id": "@graph"
+        },
+        "broaderTransitive": {
+            "@id": "http://www.w3.org/2004/02/skos/core#broaderTransitive",
+            "@type": "@id"
+        },
+        "broadMatch": {
+            "@id": "http://www.w3.org/2004/02/skos/core#broadMatch",
+            "@type": "@id"
+        },
+        "closeMatch": {
+            "@id": "http://www.w3.org/2004/02/skos/core#closeMatch",
+            "@type": "@id"
+        },
+        "exactMatch": {
+            "@id": "http://www.w3.org/2004/02/skos/core#exactMatch",
+            "@type": "@id"
+        },
+        "mappingRelation": {
+            "@id": "http://www.w3.org/2004/02/skos/core#mappingRelation",
+            "@type": "@id"
+        },
+        "broader": {
+            "@id": "http://www.w3.org/2004/02/skos/core#broader",
+            "@type": "@id"
+        },
+        "narrower": {
+            "@id": "http://www.w3.org/2004/02/skos/core#narrower",
+            "@type": "@id"
+        },
+        "narrowerTransitive": {
+            "@id": "http://www.w3.org/2004/02/skos/core#narrowerTransitive",
+            "@type": "@id"
+        },
+        "narrowMatch": {
+            "@id": "http://www.w3.org/2004/02/skos/core#narrowMatch",
+            "@type": "@id"
+        },
+        "semanticRelation": {
+            "@id": "http://www.w3.org/2004/02/skos/core#semanticRelation",
+            "@type": "@id"
+        },
+        "belongsTo": {
+            "@id": "http://rdf-vocabulary.ddialliance.org/xkos#belongsTo",
+            "@type": "@id"
+        },
+        "concept": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/",
+        "collectie": "https://data.bodemenondergrond.vlaanderen.be/id/collection/methodez/",
+        "access_right": "http://publications.europa.eu/resource/authority/access-right/",
+        "adms": "http://www.w3.org/ns/adms#",
+        "assettype": "http://purl.org/adms/assettype/",
+        "conceptscheme_alg": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/",
+        "conceptscheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/",
+        "country": "http://publications.europa.eu/resource/authority/country/",
+        "datasets": "https://datasets.bodemenondergrond.vlaanderen.be/",
+        "datatheme_be": "http://vocab.belgif.be/auth/datatheme/",
+        "datatheme_eu": "http://publications.europa.eu/resource/authority/data-theme/",
+        "dbo": "http://dbpedia.org/ontology/",
+        "dcat": "http://www.w3.org/ns/dcat#",
+        "dc": "http://purl.org/dc/elements/1.1/",
+        "dcmitype": "http://purl.org/dc/dcmitype/",
+        "dcterms": "http://purl.org/dc/terms/",
+        "dct": "http://purl.org/dc/terms/",
+        "eurovoc": "http://eurovoc.europa.eu/",
+        "file_type": "http://publications.europa.eu/resource/authority/file-type/",
+        "foaf": "http://xmlns.com/foaf/0.1/",
+        "formats": "http://www.w3.org/ns/formats/",
+        "frequency": "http://publications.europa.eu/resource/authority/frequency/",
+        "gemet": "http://www.eionet.europa.eu/gemet/concept/",
+        "gml": "http://www.opengis.net/ont/gml#",
+        "gsp": "http://www.opengis.net/ont/geosparql#",
+        "licence": "http://data.vlaanderen.be/id/licentie/modellicentie-gratis-hergebruik/",
+        "locn": "http://www.w3.org/ns/locn#",
+        "metadata": "https://data.bodemenondergrond.vlaanderen.be/ns/metadata#",
+        "omg_catalog_doc": "https://data.bodemenondergrond.vlaanderen.be/doc/catalog/",
+        "omg_catalog": "https://data.bodemenondergrond.vlaanderen.be/id/catalog/",
+        "omg_collection": "https://data.bodemenondergrond.vlaanderen.be/id/collection/",
+        "omg_dataservice": "https://data.bodemenondergrond.vlaanderen.be/id/dataservice/",
+        "omg_dataset_doc": "https://data.bodemenondergrond.vlaanderen.be/doc/dataset/",
+        "omg_dataset": "https://data.bodemenondergrond.vlaanderen.be/id/dataset/",
+        "omg_distribution_doc": "https://data.bodemenondergrond.vlaanderen.be/doc/distribution/",
+        "omg_distribution": "https://data.bodemenondergrond.vlaanderen.be/id/distribution/",
+        "omg_graphcollection": "https://data.bodemenondergrond.vlaanderen.be/id/graphcollection/",
+        "omg_graph": "https://data.bodemenondergrond.vlaanderen.be/id/graph/",
+        "omg_id": "https://data.bodemenondergrond.vlaanderen.be/id/",
+        "omg_named_graph": "https://data.bodemenondergrond.vlaanderen.be/id/namedgraph/",
+        "omg_ontology": "https://data.bodemenondergrond.vlaanderen.be/id/ontology/",
+        "omg_package": "https://data.bodemenondergrond.vlaanderen.be/id/package/",
+        "omg_periodoftime": "https://data.bodemenondergrond.vlaanderen.be/id/periodoftime/",
+        "omg_service": "https://data.bodemenondergrond.vlaanderen.be/id/service/",
+        "omg_vcard": "https://data.bodemenondergrond.vlaanderen.be/id/vcard/",
+        "org": "http://www.w3.org/ns/org#",
+        "ovo": "http://data.vlaanderen.be/id/organisatie/",
+        "owl": "http://www.w3.org/2002/07/owl#",
+        "prov": "http://www.w3.org/ns/prov#",
+        "qb": "http://purl.org/linked-data/cube#",
+        "quantitykind": "http://qudt.org/vocab/quantitykind/",
+        "qudt": "http://qudt.org/schema/qudt/",
+        "qudt-schema": "https://qudt.org/schema/qudt/",
+        "qudt-unit": "https://qudt.org/vocab/unit/",
+        "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+        "repo": "https://repo.omgeving.vlaanderen.be/artifactory/release/",
+        "rov": "http://www.w3.org/ns/regorg#",
+        "schema": "https://schema.org/",
+        "sdmx-attribute": "http://purl.org/linked-data/sdmx/2009/attribute#",
+        "sdmx-dimension": "http://purl.org/linked-data/sdmx/2009/dimension#",
+        "sdmx-measure": "http://purl.org/linked-data/sdmx/2009/measure#",
+        "sh": "http://www.w3.org/ns/shacl#",
+        "skos": "http://www.w3.org/2004/02/skos/core#",
+        "sosa": "http://www.w3.org/ns/sosa/",
+        "spdx": "http://spdx.org/rdf/terms#",
+        "ssd": "http://www.w3.org/ns/sparql-service-description#",
+        "ssn": "http://www.w3.org/ns/ssn/",
+        "ssn-system": "http://www.w3.org/ns/ssn/systems/",
+        "ts": "http://www.w3.org/ns/formats/",
+        "time": "http://www.w3.org/2006/time#",
+        "unit": "http://qudt.org/vocab/unit/",
+        "vcard": "http://www.w3.org/2006/vcard/ns#",
+        "void": "http://rdfs.org/ns/void#",
+        "wise": "http://dd.eionet.europa.eu/vocabulary/wise/ObservedProperty/",
+        "xkos": "http://rdf-vocabulary.ddialliance.org/xkos#",
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "@base": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/"
+    },
+    "graph": [
+        {
+            "id": "concept:afgeleid_van_topokaart",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.afgeleid_van_topokaart",
+            "definition": "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de topografische kaart.",
+            "inScheme": "conceptscheme:methodez",
+            "notation": "afgeleid_van_topokaart",
+            "note": "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de topografische kaart.",
+            "prefLabel": "afgeleid van topokaart",
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:berekend_op_basis_van_hoogteverschil_met_maaiveld",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.berekend_op_basis_van_hoogteverschil_met_maaiveld",
+            "definition": "De z-waarde (hoogtemeting in mTAW) is berekend op basis van het hoogteverschil met het maaiveld.",
+            "inScheme": "conceptscheme:methodez",
+            "notation": "berekend_op_basis_van_hoogteverschil_met_maaiveld",
+            "note": "De z-waarde (hoogtemeting in mTAW) is berekend op basis van het hoogteverschil met het maaiveld.",
+            "prefLabel": "berekend op basis van hoogteverschil met maaiveld",
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:dhm_v1",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v1",
+            "definition": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I.",
+            "inScheme": "conceptscheme:methodez",
+            "narrower": [
+                "concept:dhm_v1_100mx100m",
+                "concept:dhm_v1_25mx25m",
+                "concept:dhm_v1_5mx5m"
+            ],
+            "narrowerTransitive": [
+                "concept:dhm_v1_100mx100m",
+                "concept:dhm_v1_25mx25m",
+                "concept:dhm_v1_5mx5m"
+            ],
+            "notation": "dhm_v1",
+            "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I.",
+            "prefLabel": "DHM_v1",
+            "semanticRelation": [
+                "concept:dhm_v1_100mx100m",
+                "concept:dhm_v1_25mx25m",
+                "concept:dhm_v1_5mx5m"
+            ],
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:dhm_v1_100mx100m",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v1_100mx100m",
+            "broader": "concept:dhm_v1",
+            "broaderTransitive": "concept:dhm_v1",
+            "definition": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 100x100m.",
+            "inScheme": "conceptscheme:methodez",
+            "notation": "dhm_v1_100mx100m",
+            "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 100x100m.",
+            "prefLabel": "DHM_v1 100m*100m",
+            "semanticRelation": "concept:dhm_v1",
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:dhm_v1_25mx25m",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v1_25mx25m",
+            "broader": "concept:dhm_v1",
+            "broaderTransitive": "concept:dhm_v1",
+            "definition": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 25x25m.",
+            "inScheme": "conceptscheme:methodez",
+            "notation": "dhm_v1_25mx25m",
+            "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 25x25m.",
+            "prefLabel": "DHM_v1 25m*25m",
+            "semanticRelation": "concept:dhm_v1",
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:dhm_v1_5mx5m",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v1_5mx5m",
+            "broader": "concept:dhm_v1",
+            "broaderTransitive": "concept:dhm_v1",
+            "definition": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 5x5m.",
+            "inScheme": "conceptscheme:methodez",
+            "notation": "dhm_v1_5mx5m",
+            "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 5x5m.",
+            "prefLabel": "DHM_v1 5m*5m",
+            "semanticRelation": "concept:dhm_v1",
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:dhm_v2",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v2",
+            "definition": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II.",
+            "inScheme": "conceptscheme:methodez",
+            "narrower": [
+                "concept:dhm_v2_1mx1m",
+                "concept:dhm_v2_5mx5m"
+            ],
+            "narrowerTransitive": [
+                "concept:dhm_v2_1mx1m",
+                "concept:dhm_v2_5mx5m"
+            ],
+            "notation": "dhm_v2",
+            "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II.",
+            "prefLabel": "DHM_v2",
+            "semanticRelation": [
+                "concept:dhm_v2_1mx1m",
+                "concept:dhm_v2_5mx5m"
+            ],
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:dhm_v2_1mx1m",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v2_1mx1m",
+            "broader": "concept:dhm_v2",
+            "broaderTransitive": "concept:dhm_v2",
+            "definition": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II met een resolutie van 1mx1m.",
+            "inScheme": "conceptscheme:methodez",
+            "notation": "dhm_v2_1mx1m",
+            "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II met een resolutie van 1mx1m.",
+            "prefLabel": "DHM_v2 1m*1m",
+            "semanticRelation": "concept:dhm_v2",
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:dhm_v2_5mx5m",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v2_5mx5m",
+            "broader": "concept:dhm_v2",
+            "broaderTransitive": "concept:dhm_v2",
+            "definition": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II met een resolutie van 5mx5m.",
+            "inScheme": "conceptscheme:methodez",
+            "notation": "dhm_v2_5mx5m",
+            "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II met een resolutie van 5mx5m.",
+            "prefLabel": "DHM_v2 5m*5m",
+            "semanticRelation": "concept:dhm_v2",
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:gedigitaliseerd_in_google_earth",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gedigitaliseerd_in_google_earth",
+            "definition": "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de google earth kaart.",
+            "inScheme": "conceptscheme:methodez",
+            "notation": "gedigitaliseerd_in_google_earth",
+            "note": "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de google earth kaart.",
+            "prefLabel": "gedigitaliseerd in Google Earth",
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:gps",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps",
+            "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigastiesysteem (GNSS) met een nauwkeurigheid van 10 m.",
+            "inScheme": "conceptscheme:methodez",
+            "notation": "gps",
+            "note": "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigastiesysteem (GNSS) met een nauwkeurigheid van 10 m.",
+            "prefLabel": "GPS",
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:gps_rtk_flepos",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_rtk_flepos",
+            "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak.  Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS).",
+            "inScheme": "conceptscheme:methodez",
+            "narrower": [
+                "concept:gps_rtk_flepos_model_hbg03",
+                "concept:gps_rtk_flepos_model_hbg18",
+                "concept:gps_statische_fasemeting"
+            ],
+            "narrowerTransitive": [
+                "concept:gps_rtk_flepos_model_hbg03",
+                "concept:gps_rtk_flepos_model_hbg18",
+                "concept:gps_statische_fasemeting"
+            ],
+            "notation": "gps_rtk_flepos",
+            "note": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak.  Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS).",
+            "prefLabel": "GPS RTK FLEPOS",
+            "semanticRelation": [
+                "concept:gps_rtk_flepos_model_hbg03",
+                "concept:gps_rtk_flepos_model_hbg18",
+                "concept:gps_statische_fasemeting"
+            ],
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:gps_rtk_flepos_model_hbg03",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_rtk_flepos_model_hbg03",
+            "broader": "concept:gps_rtk_flepos",
+            "broaderTransitive": "concept:gps_rtk_flepos",
+            "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG03. ",
+            "inScheme": "conceptscheme:methodez",
+            "notation": "gps_rtk_flepos_model_hbg03",
+            "note": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG03. ",
+            "prefLabel": "GPS RTK FLEPOS (model hBG03)",
+            "semanticRelation": "concept:gps_rtk_flepos",
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:gps_rtk_flepos_model_hbg18",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_rtk_flepos_model_hbg18",
+            "broader": "concept:gps_rtk_flepos",
+            "broaderTransitive": "concept:gps_rtk_flepos",
+            "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG18. ",
+            "inScheme": "conceptscheme:methodez",
+            "notation": "gps_rtk_flepos_model_hbg18",
+            "note": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG18. ",
+            "prefLabel": "GPS RTK FLEPOS (model hBG18)",
+            "semanticRelation": "concept:gps_rtk_flepos",
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:gps_statische_fasemeting",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_statische_fasemeting",
+            "broader": "concept:gps_rtk_flepos",
+            "broaderTransitive": "concept:gps_rtk_flepos",
+            "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger.",
+            "inScheme": "conceptscheme:methodez",
+            "notation": "gps_statische_fasemeting",
+            "note": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger.",
+            "prefLabel": "GPS statische fasemeting",
+            "semanticRelation": "concept:gps_rtk_flepos",
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:methode_onbekend",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.methode_onbekend",
+            "altLabel": "niet te achterhalen",
+            "definition": "Er is geen informatie beschikbaar over de methode van opmeten van de z-waarde (hoogtemeting in mTAW) of de methode van opmeten van de z-waarde is niet te achterhalen uit de beschikbare informatie.",
+            "inScheme": "conceptscheme:methodez",
+            "notation": "methode_onbekend",
+            "note": "Er is geen informatie beschikbaar over de methode van opmeten van de z-waarde (hoogtemeting in mTAW) of de methode van opmeten van de z-waarde is niet te achterhalen uit de beschikbare informatie.",
+            "prefLabel": "methode onbekend",
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:topografisch_ingemeten",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.topografisch_ingemeten",
+            "definition": "De z-waarde (hoogtemeting in mTAW) is topografisch ingemeten.",
+            "inScheme": "conceptscheme:methodez",
+            "notation": "topografisch_ingemeten",
+            "note": "De z-waarde (hoogtemeting in mTAW) is topografisch ingemeten.",
+            "prefLabel": "topografisch ingemeten",
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:totaalstation",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.totaalstation",
+            "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met een totaalstation.",
+            "inScheme": "conceptscheme:methodez",
+            "notation": "totaalstation",
+            "note": "De z-waarde (hoogtemeting in mTAW) is opgemeten met een totaalstation.",
+            "prefLabel": "totaalstation",
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "concept:uit_dossier",
+            "type": "skos:Concept",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.uit_dossier",
+            "definition": "De z-waarde (hoogtemeting in mTAW) is overgenomen uit een dossier of een rapport.",
+            "inScheme": "conceptscheme:methodez",
+            "notation": "uit_dossier",
+            "note": "De z-waarde (hoogtemeting in mTAW) is overgenomen uit een dossier of een rapport.",
+            "prefLabel": "uit dossier",
+            "topConceptOf": "conceptscheme:methodez"
+        },
+        {
+            "id": "conceptscheme:methodez",
+            "type": "skos:ConceptScheme",
+            "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.conceptscheme.methodez",
+            "definition": "Methode voor het bepalen van de z waarde (of de hoogte) van een object.",
+            "hasTopConcept": [
+                "concept:afgeleid_van_topokaart",
+                "concept:berekend_op_basis_van_hoogteverschil_met_maaiveld",
+                "concept:dhm_v1",
+                "concept:dhm_v1_100mx100m",
+                "concept:dhm_v1_25mx25m",
+                "concept:dhm_v1_5mx5m",
+                "concept:dhm_v2",
+                "concept:dhm_v2_1mx1m",
+                "concept:dhm_v2_5mx5m",
+                "concept:gedigitaliseerd_in_google_earth",
+                "concept:gps",
+                "concept:gps_rtk_flepos",
+                "concept:gps_rtk_flepos_model_hbg03",
+                "concept:gps_rtk_flepos_model_hbg18",
+                "concept:gps_statische_fasemeting",
+                "concept:methode_onbekend",
+                "concept:topografisch_ingemeten",
+                "concept:totaalstation",
+                "concept:uit_dossier"
+            ],
+            "note": "Methode voor het bepalen van de z waarde (of de hoogte) van een object.",
+            "prefLabel": "Codelijst methode Z"
+        }
+    ]
+}

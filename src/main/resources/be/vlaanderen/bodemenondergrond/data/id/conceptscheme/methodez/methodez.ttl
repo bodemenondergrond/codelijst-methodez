@@ -1,0 +1,270 @@
+@prefix concept: <https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/>.
+@prefix collectie: <https://data.bodemenondergrond.vlaanderen.be/id/collection/methodez/>.
+@prefix access_right: <http://publications.europa.eu/resource/authority/access-right/>.
+@prefix adms: <http://www.w3.org/ns/adms#>.
+@prefix assettype: <http://purl.org/adms/assettype/>.
+@prefix conceptscheme_alg: <https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/>.
+@prefix conceptscheme: <https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/>.
+@prefix country: <http://publications.europa.eu/resource/authority/country/>.
+@prefix datasets: <https://datasets.bodemenondergrond.vlaanderen.be/>.
+@prefix datatheme_be: <http://vocab.belgif.be/auth/datatheme/>.
+@prefix datatheme_eu: <http://publications.europa.eu/resource/authority/data-theme/>.
+@prefix dbo: <http://dbpedia.org/ontology/>.
+@prefix dcat: <http://www.w3.org/ns/dcat#>.
+@prefix dc: <http://purl.org/dc/elements/1.1/>.
+@prefix dcmitype: <http://purl.org/dc/dcmitype/>.
+@prefix dcterms: <http://purl.org/dc/terms/>.
+@prefix dct: <http://purl.org/dc/terms/>.
+@prefix eurovoc: <http://eurovoc.europa.eu/>.
+@prefix file_type: <http://publications.europa.eu/resource/authority/file-type/>.
+@prefix foaf: <http://xmlns.com/foaf/0.1/>.
+@prefix formats: <http://www.w3.org/ns/formats/>.
+@prefix frequency: <http://publications.europa.eu/resource/authority/frequency/>.
+@prefix gemet: <http://www.eionet.europa.eu/gemet/concept/>.
+@prefix gml: <http://www.opengis.net/ont/gml#>.
+@prefix gsp: <http://www.opengis.net/ont/geosparql#>.
+@prefix licence: <http://data.vlaanderen.be/id/licentie/modellicentie-gratis-hergebruik/>.
+@prefix locn: <http://www.w3.org/ns/locn#>.
+@prefix metadata: <https://data.bodemenondergrond.vlaanderen.be/ns/metadata#>.
+@prefix omg_catalog_doc: <https://data.bodemenondergrond.vlaanderen.be/doc/catalog/>.
+@prefix omg_catalog: <https://data.bodemenondergrond.vlaanderen.be/id/catalog/>.
+@prefix omg_collection: <https://data.bodemenondergrond.vlaanderen.be/id/collection/>.
+@prefix omg_dataservice: <https://data.bodemenondergrond.vlaanderen.be/id/dataservice/>.
+@prefix omg_dataset_doc: <https://data.bodemenondergrond.vlaanderen.be/doc/dataset/>.
+@prefix omg_dataset: <https://data.bodemenondergrond.vlaanderen.be/id/dataset/>.
+@prefix omg_distribution_doc: <https://data.bodemenondergrond.vlaanderen.be/doc/distribution/>.
+@prefix omg_distribution: <https://data.bodemenondergrond.vlaanderen.be/id/distribution/>.
+@prefix omg_graphcollection: <https://data.bodemenondergrond.vlaanderen.be/id/graphcollection/>.
+@prefix omg_graph: <https://data.bodemenondergrond.vlaanderen.be/id/graph/>.
+@prefix omg_id: <https://data.bodemenondergrond.vlaanderen.be/id/>.
+@prefix omg_named_graph: <https://data.bodemenondergrond.vlaanderen.be/id/namedgraph/>.
+@prefix omg_ontology: <https://data.bodemenondergrond.vlaanderen.be/id/ontology/>.
+@prefix omg_package: <https://data.bodemenondergrond.vlaanderen.be/id/package/>.
+@prefix omg_periodoftime: <https://data.bodemenondergrond.vlaanderen.be/id/periodoftime/>.
+@prefix omg_service: <https://data.bodemenondergrond.vlaanderen.be/id/service/>.
+@prefix omg_vcard: <https://data.bodemenondergrond.vlaanderen.be/id/vcard/>.
+@prefix org: <http://www.w3.org/ns/org#>.
+@prefix ovo: <http://data.vlaanderen.be/id/organisatie/>.
+@prefix owl: <http://www.w3.org/2002/07/owl#>.
+@prefix prov: <http://www.w3.org/ns/prov#>.
+@prefix qb: <http://purl.org/linked-data/cube#>.
+@prefix quantitykind: <http://qudt.org/vocab/quantitykind/>.
+@prefix qudt: <http://qudt.org/schema/qudt/>.
+@prefix qudt-schema: <https://qudt.org/schema/qudt/>.
+@prefix qudt-unit: <https://qudt.org/vocab/unit/>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix repo: <https://repo.omgeving.vlaanderen.be/artifactory/release/>.
+@prefix rov: <http://www.w3.org/ns/regorg#>.
+@prefix schema: <https://schema.org/>.
+@prefix sdmx-attribute: <http://purl.org/linked-data/sdmx/2009/attribute#>.
+@prefix sdmx-dimension: <http://purl.org/linked-data/sdmx/2009/dimension#>.
+@prefix sdmx-measure: <http://purl.org/linked-data/sdmx/2009/measure#>.
+@prefix sh: <http://www.w3.org/ns/shacl#>.
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix sosa: <http://www.w3.org/ns/sosa/>.
+@prefix spdx: <http://spdx.org/rdf/terms#>.
+@prefix ssd: <http://www.w3.org/ns/sparql-service-description#>.
+@prefix ssn: <http://www.w3.org/ns/ssn/>.
+@prefix ssn-system: <http://www.w3.org/ns/ssn/systems/>.
+@prefix ts: <http://www.w3.org/ns/formats/>.
+@prefix time: <http://www.w3.org/2006/time#>.
+@prefix unit: <http://qudt.org/vocab/unit/>.
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#>.
+@prefix void: <http://rdfs.org/ns/void#>.
+@prefix wise: <http://dd.eionet.europa.eu/vocabulary/wise/ObservedProperty/>.
+@prefix xkos: <http://rdf-vocabulary.ddialliance.org/xkos#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+
+concept:afgeleid_van_topokaart dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.afgeleid_van_topokaart";
+    a skos:Concept;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de topografische kaart."@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:notation "afgeleid_van_topokaart";
+    skos:note "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de topografische kaart."@nl;
+    skos:prefLabel "afgeleid van topokaart"@nl;
+    skos:topConceptOf conceptscheme:methodez.
+concept:berekend_op_basis_van_hoogteverschil_met_maaiveld dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.berekend_op_basis_van_hoogteverschil_met_maaiveld";
+    a skos:Concept;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) is berekend op basis van het hoogteverschil met het maaiveld."@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:notation "berekend_op_basis_van_hoogteverschil_met_maaiveld";
+    skos:note "De z-waarde (hoogtemeting in mTAW) is berekend op basis van het hoogteverschil met het maaiveld."@nl;
+    skos:prefLabel "berekend op basis van hoogteverschil met maaiveld"@nl;
+    skos:topConceptOf conceptscheme:methodez.
+concept:dhm_v1 dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v1";
+    a skos:Concept;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I."@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:narrower concept:dhm_v1_100mx100m, concept:dhm_v1_25mx25m, concept:dhm_v1_5mx5m;
+    skos:narrowerTransitive concept:dhm_v1_100mx100m, concept:dhm_v1_25mx25m, concept:dhm_v1_5mx5m;
+    skos:notation "dhm_v1";
+    skos:note "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I."@nl;
+    skos:prefLabel "DHM_v1"@nl;
+    skos:semanticRelation concept:dhm_v1_100mx100m, concept:dhm_v1_25mx25m, concept:dhm_v1_5mx5m;
+    skos:topConceptOf conceptscheme:methodez.
+concept:dhm_v1_100mx100m dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v1_100mx100m";
+    a skos:Concept;
+    skos:broader concept:dhm_v1;
+    skos:broaderTransitive concept:dhm_v1;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 100x100m."@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:notation "dhm_v1_100mx100m";
+    skos:note "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 100x100m."@nl;
+    skos:prefLabel "DHM_v1 100m*100m"@nl;
+    skos:semanticRelation concept:dhm_v1;
+    skos:topConceptOf conceptscheme:methodez.
+concept:dhm_v1_25mx25m dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v1_25mx25m";
+    a skos:Concept;
+    skos:broader concept:dhm_v1;
+    skos:broaderTransitive concept:dhm_v1;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 25x25m."@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:notation "dhm_v1_25mx25m";
+    skos:note "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 25x25m."@nl;
+    skos:prefLabel "DHM_v1 25m*25m"@nl;
+    skos:semanticRelation concept:dhm_v1;
+    skos:topConceptOf conceptscheme:methodez.
+concept:dhm_v1_5mx5m dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v1_5mx5m";
+    a skos:Concept;
+    skos:broader concept:dhm_v1;
+    skos:broaderTransitive concept:dhm_v1;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 5x5m."@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:notation "dhm_v1_5mx5m";
+    skos:note "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 5x5m."@nl;
+    skos:prefLabel "DHM_v1 5m*5m"@nl;
+    skos:semanticRelation concept:dhm_v1;
+    skos:topConceptOf conceptscheme:methodez.
+concept:dhm_v2 dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v2";
+    a skos:Concept;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II."@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:narrower concept:dhm_v2_1mx1m, concept:dhm_v2_5mx5m;
+    skos:narrowerTransitive concept:dhm_v2_1mx1m, concept:dhm_v2_5mx5m;
+    skos:notation "dhm_v2";
+    skos:note "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II."@nl;
+    skos:prefLabel "DHM_v2"@nl;
+    skos:semanticRelation concept:dhm_v2_1mx1m, concept:dhm_v2_5mx5m;
+    skos:topConceptOf conceptscheme:methodez.
+concept:dhm_v2_1mx1m dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v2_1mx1m";
+    a skos:Concept;
+    skos:broader concept:dhm_v2;
+    skos:broaderTransitive concept:dhm_v2;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II met een resolutie van 1mx1m."@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:notation "dhm_v2_1mx1m";
+    skos:note "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II met een resolutie van 1mx1m."@nl;
+    skos:prefLabel "DHM_v2 1m*1m"@nl;
+    skos:semanticRelation concept:dhm_v2;
+    skos:topConceptOf conceptscheme:methodez.
+concept:dhm_v2_5mx5m dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v2_5mx5m";
+    a skos:Concept;
+    skos:broader concept:dhm_v2;
+    skos:broaderTransitive concept:dhm_v2;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II met een resolutie van 5mx5m."@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:notation "dhm_v2_5mx5m";
+    skos:note "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II met een resolutie van 5mx5m."@nl;
+    skos:prefLabel "DHM_v2 5m*5m"@nl;
+    skos:semanticRelation concept:dhm_v2;
+    skos:topConceptOf conceptscheme:methodez.
+concept:gedigitaliseerd_in_google_earth dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gedigitaliseerd_in_google_earth";
+    a skos:Concept;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de google earth kaart."@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:notation "gedigitaliseerd_in_google_earth";
+    skos:note "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de google earth kaart."@nl;
+    skos:prefLabel "gedigitaliseerd in Google Earth"@nl;
+    skos:topConceptOf conceptscheme:methodez.
+concept:gps dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps";
+    a skos:Concept;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigastiesysteem (GNSS) met een nauwkeurigheid van 10 m."@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:notation "gps";
+    skos:note "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigastiesysteem (GNSS) met een nauwkeurigheid van 10 m."@nl;
+    skos:prefLabel "GPS"@nl;
+    skos:topConceptOf conceptscheme:methodez.
+concept:gps_rtk_flepos dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_rtk_flepos";
+    a skos:Concept;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak.  Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS)."@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:narrower concept:gps_rtk_flepos_model_hbg03, concept:gps_rtk_flepos_model_hbg18, concept:gps_statische_fasemeting;
+    skos:narrowerTransitive concept:gps_rtk_flepos_model_hbg03, concept:gps_rtk_flepos_model_hbg18, concept:gps_statische_fasemeting;
+    skos:notation "gps_rtk_flepos";
+    skos:note "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak.  Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS)."@nl;
+    skos:prefLabel "GPS RTK FLEPOS"@nl;
+    skos:semanticRelation concept:gps_rtk_flepos_model_hbg03, concept:gps_rtk_flepos_model_hbg18, concept:gps_statische_fasemeting;
+    skos:topConceptOf conceptscheme:methodez.
+concept:gps_rtk_flepos_model_hbg03 dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_rtk_flepos_model_hbg03";
+    a skos:Concept;
+    skos:broader concept:gps_rtk_flepos;
+    skos:broaderTransitive concept:gps_rtk_flepos;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG03. "@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:notation "gps_rtk_flepos_model_hbg03";
+    skos:note "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG03. "@nl;
+    skos:prefLabel "GPS RTK FLEPOS (model hBG03)"@nl;
+    skos:semanticRelation concept:gps_rtk_flepos;
+    skos:topConceptOf conceptscheme:methodez.
+concept:gps_rtk_flepos_model_hbg18 dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_rtk_flepos_model_hbg18";
+    a skos:Concept;
+    skos:broader concept:gps_rtk_flepos;
+    skos:broaderTransitive concept:gps_rtk_flepos;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG18. "@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:notation "gps_rtk_flepos_model_hbg18";
+    skos:note "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG18. "@nl;
+    skos:prefLabel "GPS RTK FLEPOS (model hBG18)"@nl;
+    skos:semanticRelation concept:gps_rtk_flepos;
+    skos:topConceptOf conceptscheme:methodez.
+concept:gps_statische_fasemeting dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_statische_fasemeting";
+    a skos:Concept;
+    skos:broader concept:gps_rtk_flepos;
+    skos:broaderTransitive concept:gps_rtk_flepos;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger."@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:notation "gps_statische_fasemeting";
+    skos:note "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger."@nl;
+    skos:prefLabel "GPS statische fasemeting"@nl;
+    skos:semanticRelation concept:gps_rtk_flepos;
+    skos:topConceptOf conceptscheme:methodez.
+concept:methode_onbekend dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.methode_onbekend";
+    a skos:Concept;
+    skos:altLabel "niet te achterhalen"@nl;
+    skos:definition "Er is geen informatie beschikbaar over de methode van opmeten van de z-waarde (hoogtemeting in mTAW) of de methode van opmeten van de z-waarde is niet te achterhalen uit de beschikbare informatie."@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:notation "methode_onbekend";
+    skos:note "Er is geen informatie beschikbaar over de methode van opmeten van de z-waarde (hoogtemeting in mTAW) of de methode van opmeten van de z-waarde is niet te achterhalen uit de beschikbare informatie."@nl;
+    skos:prefLabel "methode onbekend"@nl;
+    skos:topConceptOf conceptscheme:methodez.
+concept:topografisch_ingemeten dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.topografisch_ingemeten";
+    a skos:Concept;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) is topografisch ingemeten."@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:notation "topografisch_ingemeten";
+    skos:note "De z-waarde (hoogtemeting in mTAW) is topografisch ingemeten."@nl;
+    skos:prefLabel "topografisch ingemeten"@nl;
+    skos:topConceptOf conceptscheme:methodez.
+concept:totaalstation dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.totaalstation";
+    a skos:Concept;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) is opgemeten met een totaalstation."@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:notation "totaalstation";
+    skos:note "De z-waarde (hoogtemeting in mTAW) is opgemeten met een totaalstation."@nl;
+    skos:prefLabel "totaalstation"@nl;
+    skos:topConceptOf conceptscheme:methodez.
+concept:uit_dossier dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.uit_dossier";
+    a skos:Concept;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) is overgenomen uit een dossier of een rapport."@nl;
+    skos:inScheme conceptscheme:methodez;
+    skos:notation "uit_dossier";
+    skos:note "De z-waarde (hoogtemeting in mTAW) is overgenomen uit een dossier of een rapport."@nl;
+    skos:prefLabel "uit dossier"@nl;
+    skos:topConceptOf conceptscheme:methodez.
+conceptscheme:methodez dc:identifier "be.vlaanderen.bodemenondergrond.data.id.conceptscheme.methodez";
+    a skos:ConceptScheme;
+    skos:definition "Methode voor het bepalen van de z waarde (of de hoogte) van een object."@nl;
+    skos:hasTopConcept concept:afgeleid_van_topokaart, concept:berekend_op_basis_van_hoogteverschil_met_maaiveld, concept:dhm_v1, concept:dhm_v1_100mx100m, concept:dhm_v1_25mx25m, concept:dhm_v1_5mx5m, concept:dhm_v2, concept:dhm_v2_1mx1m, concept:dhm_v2_5mx5m, concept:gedigitaliseerd_in_google_earth, concept:gps, concept:gps_rtk_flepos, concept:gps_rtk_flepos_model_hbg03, concept:gps_rtk_flepos_model_hbg18, concept:gps_statische_fasemeting, concept:methode_onbekend, concept:topografisch_ingemeten, concept:totaalstation, concept:uit_dossier;
+    skos:note "Methode voor het bepalen van de z waarde (of de hoogte) van een object."@nl;
+    skos:prefLabel "Codelijst methode Z"@nl.

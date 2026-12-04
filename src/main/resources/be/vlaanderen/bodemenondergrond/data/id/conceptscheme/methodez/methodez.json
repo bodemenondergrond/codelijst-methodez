@@ -1,0 +1,307 @@
+[
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/afgeleid_van_topokaart",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.afgeleid_van_topokaart",
+        "definition": "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de topografische kaart.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "notation": "afgeleid_van_topokaart",
+        "note": "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de topografische kaart.",
+        "prefLabel": "afgeleid van topokaart",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/berekend_op_basis_van_hoogteverschil_met_maaiveld",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.berekend_op_basis_van_hoogteverschil_met_maaiveld",
+        "definition": "De z-waarde (hoogtemeting in mTAW) is berekend op basis van het hoogteverschil met het maaiveld.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "notation": "berekend_op_basis_van_hoogteverschil_met_maaiveld",
+        "note": "De z-waarde (hoogtemeting in mTAW) is berekend op basis van het hoogteverschil met het maaiveld.",
+        "prefLabel": "berekend op basis van hoogteverschil met maaiveld",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v1",
+        "definition": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "narrower": [
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_100mx100m",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_25mx25m",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_5mx5m"
+        ],
+        "narrowerTransitive": [
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_100mx100m",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_25mx25m",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_5mx5m"
+        ],
+        "notation": "dhm_v1",
+        "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I.",
+        "prefLabel": "DHM_v1",
+        "semanticRelation": [
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_100mx100m",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_25mx25m",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_5mx5m"
+        ],
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_100mx100m",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v1_100mx100m",
+        "broader": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1",
+        "broaderTransitive": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1",
+        "definition": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 100x100m.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "notation": "dhm_v1_100mx100m",
+        "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 100x100m.",
+        "prefLabel": "DHM_v1 100m*100m",
+        "semanticRelation": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_25mx25m",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v1_25mx25m",
+        "broader": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1",
+        "broaderTransitive": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1",
+        "definition": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 25x25m.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "notation": "dhm_v1_25mx25m",
+        "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 25x25m.",
+        "prefLabel": "DHM_v1 25m*25m",
+        "semanticRelation": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_5mx5m",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v1_5mx5m",
+        "broader": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1",
+        "broaderTransitive": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1",
+        "definition": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 5x5m.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "notation": "dhm_v1_5mx5m",
+        "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 5x5m.",
+        "prefLabel": "DHM_v1 5m*5m",
+        "semanticRelation": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v2",
+        "definition": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "narrower": [
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2_1mx1m",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2_5mx5m"
+        ],
+        "narrowerTransitive": [
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2_1mx1m",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2_5mx5m"
+        ],
+        "notation": "dhm_v2",
+        "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II.",
+        "prefLabel": "DHM_v2",
+        "semanticRelation": [
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2_1mx1m",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2_5mx5m"
+        ],
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2_1mx1m",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v2_1mx1m",
+        "broader": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2",
+        "broaderTransitive": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2",
+        "definition": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II met een resolutie van 1mx1m.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "notation": "dhm_v2_1mx1m",
+        "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II met een resolutie van 1mx1m.",
+        "prefLabel": "DHM_v2 1m*1m",
+        "semanticRelation": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2_5mx5m",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.dhm_v2_5mx5m",
+        "broader": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2",
+        "broaderTransitive": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2",
+        "definition": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II met een resolutie van 5mx5m.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "notation": "dhm_v2_5mx5m",
+        "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II met een resolutie van 5mx5m.",
+        "prefLabel": "DHM_v2 5m*5m",
+        "semanticRelation": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gedigitaliseerd_in_google_earth",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gedigitaliseerd_in_google_earth",
+        "definition": "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de google earth kaart.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "notation": "gedigitaliseerd_in_google_earth",
+        "note": "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de google earth kaart.",
+        "prefLabel": "gedigitaliseerd in Google Earth",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps",
+        "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigastiesysteem (GNSS) met een nauwkeurigheid van 10 m.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "notation": "gps",
+        "note": "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigastiesysteem (GNSS) met een nauwkeurigheid van 10 m.",
+        "prefLabel": "GPS",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_rtk_flepos",
+        "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak.  Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS).",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "narrower": [
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos_model_hbg03",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos_model_hbg18",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_statische_fasemeting"
+        ],
+        "narrowerTransitive": [
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos_model_hbg03",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos_model_hbg18",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_statische_fasemeting"
+        ],
+        "notation": "gps_rtk_flepos",
+        "note": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak.  Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS).",
+        "prefLabel": "GPS RTK FLEPOS",
+        "semanticRelation": [
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos_model_hbg03",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos_model_hbg18",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_statische_fasemeting"
+        ],
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos_model_hbg03",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_rtk_flepos_model_hbg03",
+        "broader": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
+        "broaderTransitive": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
+        "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG03. ",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "notation": "gps_rtk_flepos_model_hbg03",
+        "note": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG03. ",
+        "prefLabel": "GPS RTK FLEPOS (model hBG03)",
+        "semanticRelation": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos_model_hbg18",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_rtk_flepos_model_hbg18",
+        "broader": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
+        "broaderTransitive": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
+        "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG18. ",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "notation": "gps_rtk_flepos_model_hbg18",
+        "note": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG18. ",
+        "prefLabel": "GPS RTK FLEPOS (model hBG18)",
+        "semanticRelation": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_statische_fasemeting",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_statische_fasemeting",
+        "broader": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
+        "broaderTransitive": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
+        "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "notation": "gps_statische_fasemeting",
+        "note": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger.",
+        "prefLabel": "GPS statische fasemeting",
+        "semanticRelation": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/methode_onbekend",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.methode_onbekend",
+        "altLabel": "niet te achterhalen",
+        "definition": "Er is geen informatie beschikbaar over de methode van opmeten van de z-waarde (hoogtemeting in mTAW) of de methode van opmeten van de z-waarde is niet te achterhalen uit de beschikbare informatie.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "notation": "methode_onbekend",
+        "note": "Er is geen informatie beschikbaar over de methode van opmeten van de z-waarde (hoogtemeting in mTAW) of de methode van opmeten van de z-waarde is niet te achterhalen uit de beschikbare informatie.",
+        "prefLabel": "methode onbekend",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/topografisch_ingemeten",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.topografisch_ingemeten",
+        "definition": "De z-waarde (hoogtemeting in mTAW) is topografisch ingemeten.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "notation": "topografisch_ingemeten",
+        "note": "De z-waarde (hoogtemeting in mTAW) is topografisch ingemeten.",
+        "prefLabel": "topografisch ingemeten",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/totaalstation",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.totaalstation",
+        "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met een totaalstation.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "notation": "totaalstation",
+        "note": "De z-waarde (hoogtemeting in mTAW) is opgemeten met een totaalstation.",
+        "prefLabel": "totaalstation",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/uit_dossier",
+        "type": "http://www.w3.org/2004/02/skos/core#Concept",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.uit_dossier",
+        "definition": "De z-waarde (hoogtemeting in mTAW) is overgenomen uit een dossier of een rapport.",
+        "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "notation": "uit_dossier",
+        "note": "De z-waarde (hoogtemeting in mTAW) is overgenomen uit een dossier of een rapport.",
+        "prefLabel": "uit dossier",
+        "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
+    },
+    {
+        "id": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
+        "type": "http://www.w3.org/2004/02/skos/core#ConceptScheme",
+        "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.conceptscheme.methodez",
+        "definition": "Methode voor het bepalen van de z waarde (of de hoogte) van een object.",
+        "hasTopConcept": [
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/afgeleid_van_topokaart",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/berekend_op_basis_van_hoogteverschil_met_maaiveld",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_100mx100m",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_25mx25m",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v1_5mx5m",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2_1mx1m",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/dhm_v2_5mx5m",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gedigitaliseerd_in_google_earth",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos_model_hbg03",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos_model_hbg18",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_statische_fasemeting",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/methode_onbekend",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/topografisch_ingemeten",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/totaalstation",
+            "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/uit_dossier"
+        ],
+        "note": "Methode voor het bepalen van de z waarde (of de hoogte) van een object.",
+        "prefLabel": "Codelijst methode Z"
+    }
+]
