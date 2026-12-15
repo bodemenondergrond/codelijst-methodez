@@ -86,8 +86,8 @@ metadata :
   dataset :
     provenance:
       label: "Deze codelijst beschrijft de Z methodes"
-    title: "Dataset van de codelijst van bodem en ondergrond."
-    description: "Deze dataset bevat de codelijst van dragers voor het Chemische Stoffen en Omgevingsparameters-Register (CSOR) van de Vlaamse overheid, Departement Omgeving. Een drager beschrijft het medium waarin het kenmerk geobserveerd wordt. De codelijst bevat 11 dragers gepubliceerd als SKOS concept scheme via Linked Data."
+    title: "Dataset van de codelijst methode Z."
+    description: "Deze dataset bevat de codelijst van methodes voor het bepalen van de Z waarde (of de hoogte) van een object, zoals gebruikt binnen Databank Ondergrond Vlaanderen (DOV). De codelijst bevat 19 methodes gepubliceerd als SKOS concept scheme via Linked Data."
     temporal : https://data.omgeving.vlaanderen.be/id/periodoftime/dataset_omg
     type : http://www.w3.org/ns/dcat#Dataset
   distribution :
@@ -117,7 +117,7 @@ metadata :
       type: http://www.w3.org/ns/dcat#Distribution
     json:
       title: "Codelijst van z methodes, geserialiseerd als json-formaat."
-      description: "Codelijst van dragers voor het CSOR, geserialiseerd als json bestand."
+      description: "Codelijst van z methodes, geserialiseerd als json bestand."
       mediaType: https://www.iana.org/assignments/media-types/application/json
       format: http://publications.europa.eu/resource/authority/file-type/JSON
       type: http://www.w3.org/ns/dcat#Distribution

@@ -144,10 +144,10 @@
         "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gedigitaliseerd_in_google_earth",
         "type": "http://www.w3.org/2004/02/skos/core#Concept",
         "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gedigitaliseerd_in_google_earth",
-        "definition": "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de google earth kaart.",
+        "definition": "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de Google Earth kaart.",
         "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
         "notation": "gedigitaliseerd_in_google_earth",
-        "note": "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de google earth kaart.",
+        "note": "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de Google Earth kaart.",
         "prefLabel": "gedigitaliseerd in Google Earth",
         "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
     },
@@ -155,10 +155,13 @@
         "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps",
         "type": "http://www.w3.org/2004/02/skos/core#Concept",
         "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps",
-        "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigastiesysteem (GNSS) met een nauwkeurigheid van 10 m.",
+        "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigatiesysteem (GNSS) met een nauwkeurigheid van 10 m.",
         "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
         "notation": "gps",
-        "note": "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigastiesysteem (GNSS) met een nauwkeurigheid van 10 m.",
+        "note": [
+            "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigatiesysteem (GNSS) met een nauwkeurigheid van 10 m.",
+            "Deze code wordt binnen DOV hoofdzakelijk gebruikt voor z-waarden opgemeten met een handheld GPS/GNSS systeem (o.a. een smartphone valt hieronder)."
+        ],
         "prefLabel": "GPS",
         "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
     },
@@ -166,7 +169,7 @@
         "id": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
         "type": "http://www.w3.org/2004/02/skos/core#Concept",
         "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_rtk_flepos",
-        "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak.  Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS).",
+        "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS).",
         "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
         "narrower": [
             "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos_model_hbg03",
@@ -179,7 +182,10 @@
             "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_statische_fasemeting"
         ],
         "notation": "gps_rtk_flepos",
-        "note": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak.  Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS).",
+        "note": [
+            "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS).",
+            "Deze code is specifiek bedoeld voor een z-waarde opgemeten met behulp van een RTK-GPS gebruikmakend van het FLEPOS netwerk."
+        ],
         "prefLabel": "GPS RTK FLEPOS",
         "semanticRelation": [
             "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos_model_hbg03",
@@ -194,10 +200,13 @@
         "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_rtk_flepos_model_hbg03",
         "broader": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
         "broaderTransitive": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
-        "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG03. ",
+        "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het hoogteconversiemodel hBG03.",
         "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
         "notation": "gps_rtk_flepos_model_hbg03",
-        "note": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG03. ",
+        "note": [
+            "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het hoogteconversiemodel hBG03.",
+            "Deze code is specifiek bedoeld voor een z-waarde opgemeten met behulp van een RTK-GPS gebruikmakend van het FLEPOS netwerk en het NGI hoogteconversiemodel hBG03."
+        ],
         "prefLabel": "GPS RTK FLEPOS (model hBG03)",
         "semanticRelation": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
         "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
@@ -208,10 +217,13 @@
         "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_rtk_flepos_model_hbg18",
         "broader": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
         "broaderTransitive": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
-        "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG18. ",
+        "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het hoogteconversiemodel hBG18.",
         "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
         "notation": "gps_rtk_flepos_model_hbg18",
-        "note": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG18. ",
+        "note": [
+            "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het hoogteconversiemodel hBG18.",
+            "Deze code is specifiek bedoeld voor een z-waarde opgemeten met behulp van een RTK-GPS gebruikmakend van het FLEPOS netwerk en het NGI hoogteconversiemodel hBG18."
+        ],
         "prefLabel": "GPS RTK FLEPOS (model hBG18)",
         "semanticRelation": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
         "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"
@@ -222,10 +234,13 @@
         "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_statische_fasemeting",
         "broader": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
         "broaderTransitive": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
-        "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger.",
+        "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van een referentieontvanger.",
         "inScheme": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez",
         "notation": "gps_statische_fasemeting",
-        "note": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger.",
+        "note": [
+            "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van een referentieontvanger.",
+            "Deze code kan gebruikt worden voor alle DGPS (en dus ook RTK) opmetingen waarbij een centimeternauwkeurigheid bereikt wordt. Voor DGPS opmetingen waarbij geen centimeternauwkeurigheid bereikt wordt, dient een andere code gebruikt te worden."
+        ],
         "prefLabel": "GPS statische fasemeting",
         "semanticRelation": "https://data.bodemenondergrond.vlaanderen.be/id/concept/methodez/gps_rtk_flepos",
         "topConceptOf": "https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/methodez"

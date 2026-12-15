@@ -171,28 +171,28 @@ concept:dhm_v2_5mx5m dc:identifier "be.vlaanderen.bodemenondergrond.data.id.conc
     skos:topConceptOf conceptscheme:methodez.
 concept:gedigitaliseerd_in_google_earth dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gedigitaliseerd_in_google_earth";
     a skos:Concept;
-    skos:definition "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de google earth kaart."@nl;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de Google Earth kaart."@nl;
     skos:inScheme conceptscheme:methodez;
     skos:notation "gedigitaliseerd_in_google_earth";
-    skos:note "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de google earth kaart."@nl;
+    skos:note "De z-waarde (hoogtemeting in mTAW) is bepaald op basis van de Google Earth kaart."@nl;
     skos:prefLabel "gedigitaliseerd in Google Earth"@nl;
     skos:topConceptOf conceptscheme:methodez.
 concept:gps dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps";
     a skos:Concept;
-    skos:definition "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigastiesysteem (GNSS) met een nauwkeurigheid van 10 m."@nl;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigatiesysteem (GNSS) met een nauwkeurigheid van 10 m."@nl;
     skos:inScheme conceptscheme:methodez;
     skos:notation "gps";
-    skos:note "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigastiesysteem (GNSS) met een nauwkeurigheid van 10 m."@nl;
+    skos:note "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigatiesysteem (GNSS) met een nauwkeurigheid van 10 m."@nl, "Deze code wordt binnen DOV hoofdzakelijk gebruikt voor z-waarden opgemeten met een handheld GPS/GNSS systeem (o.a. een smartphone valt hieronder)."@nl;
     skos:prefLabel "GPS"@nl;
     skos:topConceptOf conceptscheme:methodez.
 concept:gps_rtk_flepos dc:identifier "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_rtk_flepos";
     a skos:Concept;
-    skos:definition "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak.  Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS)."@nl;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS)."@nl;
     skos:inScheme conceptscheme:methodez;
     skos:narrower concept:gps_rtk_flepos_model_hbg03, concept:gps_rtk_flepos_model_hbg18, concept:gps_statische_fasemeting;
     skos:narrowerTransitive concept:gps_rtk_flepos_model_hbg03, concept:gps_rtk_flepos_model_hbg18, concept:gps_statische_fasemeting;
     skos:notation "gps_rtk_flepos";
-    skos:note "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak.  Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS)."@nl;
+    skos:note "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS)."@nl, "Deze code is specifiek bedoeld voor een z-waarde opgemeten met behulp van een RTK-GPS gebruikmakend van het FLEPOS netwerk."@nl;
     skos:prefLabel "GPS RTK FLEPOS"@nl;
     skos:semanticRelation concept:gps_rtk_flepos_model_hbg03, concept:gps_rtk_flepos_model_hbg18, concept:gps_statische_fasemeting;
     skos:topConceptOf conceptscheme:methodez.
@@ -200,10 +200,10 @@ concept:gps_rtk_flepos_model_hbg03 dc:identifier "be.vlaanderen.bodemenondergron
     a skos:Concept;
     skos:broader concept:gps_rtk_flepos;
     skos:broaderTransitive concept:gps_rtk_flepos;
-    skos:definition "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG03. "@nl;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het hoogteconversiemodel hBG03."@nl;
     skos:inScheme conceptscheme:methodez;
     skos:notation "gps_rtk_flepos_model_hbg03";
-    skos:note "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referenteistations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG03. "@nl;
+    skos:note "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het hoogteconversiemodel hBG03."@nl, "Deze code is specifiek bedoeld voor een z-waarde opgemeten met behulp van een RTK-GPS gebruikmakend van het FLEPOS netwerk en het NGI hoogteconversiemodel hBG03."@nl;
     skos:prefLabel "GPS RTK FLEPOS (model hBG03)"@nl;
     skos:semanticRelation concept:gps_rtk_flepos;
     skos:topConceptOf conceptscheme:methodez.
@@ -211,10 +211,10 @@ concept:gps_rtk_flepos_model_hbg18 dc:identifier "be.vlaanderen.bodemenondergron
     a skos:Concept;
     skos:broader concept:gps_rtk_flepos;
     skos:broaderTransitive concept:gps_rtk_flepos;
-    skos:definition "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG18. "@nl;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het hoogteconversiemodel hBG18."@nl;
     skos:inScheme conceptscheme:methodez;
     skos:notation "gps_rtk_flepos_model_hbg18";
-    skos:note "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het  hoogte-conversiemodel hBG18. "@nl;
+    skos:note "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van referentiestations volgens de 'Real Time Kinematic' aanpak. Voor de foutcorrectie wordt gebruik gemaakt van het GNSS-referentiestationnetwerk van Digitaal Vlaanderen (FLEPOS). Voor de conversie naar mTAW wordt gebruik gemaakt van het hoogteconversiemodel hBG18."@nl, "Deze code is specifiek bedoeld voor een z-waarde opgemeten met behulp van een RTK-GPS gebruikmakend van het FLEPOS netwerk en het NGI hoogteconversiemodel hBG18."@nl;
     skos:prefLabel "GPS RTK FLEPOS (model hBG18)"@nl;
     skos:semanticRelation concept:gps_rtk_flepos;
     skos:topConceptOf conceptscheme:methodez.
@@ -222,10 +222,10 @@ concept:gps_statische_fasemeting dc:identifier "be.vlaanderen.bodemenondergrond.
     a skos:Concept;
     skos:broader concept:gps_rtk_flepos;
     skos:broaderTransitive concept:gps_rtk_flepos;
-    skos:definition "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger."@nl;
+    skos:definition "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van een referentieontvanger."@nl;
     skos:inScheme conceptscheme:methodez;
     skos:notation "gps_statische_fasemeting";
-    skos:note "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigastiesystesm (GNSS) en foutcorrectie met behulp van een referentieontvanger."@nl;
+    skos:note "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van een referentieontvanger."@nl, "Deze code kan gebruikt worden voor alle DGPS (en dus ook RTK) opmetingen waarbij een centimeternauwkeurigheid bereikt wordt. Voor DGPS opmetingen waarbij geen centimeternauwkeurigheid bereikt wordt, dient een andere code gebruikt te worden."@nl;
     skos:prefLabel "GPS statische fasemeting"@nl;
     skos:semanticRelation concept:gps_rtk_flepos;
     skos:topConceptOf conceptscheme:methodez.

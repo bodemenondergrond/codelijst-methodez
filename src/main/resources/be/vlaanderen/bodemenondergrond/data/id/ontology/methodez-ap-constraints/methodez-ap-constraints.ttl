@@ -28,10 +28,10 @@ beo_ont:methodez
     rdfs:comment
                     "Specifieert hoe de data in de codelijst van z-methodes te encoderen in RDF (i.e. RDF termen, kardinaliteiten,...)."@en ;
     rdfs:label      "z-methodes AP Constraints Limited"@en ;
-    dct:abstract    "Het z-methodes applicatieprofiel specifieert de RDF termen (klassen en properties) en bijhorende constraints die gebruikt worden voor het beschrijven van z-methodes. Het maakt hierbij zoveel mogelijk gebruik van bestaande termen (klassen en properties) uit bestaande , skos, dbo, dbp en een minimale set van nieuwe termen gedefinieerd in het z-methodes Vocabularium."@en ;
+    dct:abstract    "Het z-methodes applicatieprofiel specifieert de RDF termen (klassen en properties) en bijhorende constraints die gebruikt worden voor het beschrijven van z-methodes. Het maakt hierbij zoveel mogelijk gebruik van bestaande termen (klassen en properties) uit bestaande vocabularia (skos, dbo, dbp) en een minimale set van nieuwe termen gedefinieerd in het z-methodes Vocabularium."@en ;
     dct:alternative "z-methodes AP Shapes"@en ;
     dct:creator     beo_ag_cl:creator ;
-    dct:description "Dit is de SHACL encodering van het applicatieprofiel van een z-methodes dat de eerste stap van de transformatie vanuit csv controleert."@en ;
+    dct:description "Dit is de SHACL encodering van het applicatieprofiel van de codelijst z-methodes dat de eerste stap van de transformatie vanuit csv controleert."@en ;
     dct:issued      "2023-10-23"^^xsd:date ;
     dct:title       "z-methodes AP Constraints Limited"@en ;
     xkos:belongsTo  beo_dataset:codelijst-methodes ;
@@ -62,10 +62,9 @@ ons:schema
 
 ons:matrix
     a                sh:NodeShape ;
-    rdfs:label       "matrix"@en ;
-    sh:name          "matrix"@en ;
-    sh:description   "analysemethodes"@en ;
-    rdfs:comment     "compendia onderhouden door VITO"@en ;
+    rdfs:label       "z-methode"@en ;
+    sh:name          "z-methode"@en ;
+    sh:description   "Een methode voor het bepalen van de Z waarde (of de hoogte) van een object."@en ;
     rdfs:isDefinedBy beo_ont:methodez, beo_voc:methodez ;
     sh:property      beo_ps:notation, beo_ps:inScheme,
                      beo_ps:references, beo_ps:definition,
