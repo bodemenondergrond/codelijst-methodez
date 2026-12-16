@@ -470,8 +470,7 @@
             "notation": "dhm_v1_100mx100m",
             "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 100x100m.",
             "prefLabel": "DHM_v1 100m*100m",
-            "semanticRelation": "concept:dhm_v1",
-            "topConceptOf": "conceptscheme:methodez"
+            "semanticRelation": "concept:dhm_v1"
         },
         {
             "id": "concept:dhm_v1_25mx25m",
@@ -484,8 +483,7 @@
             "notation": "dhm_v1_25mx25m",
             "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 25x25m.",
             "prefLabel": "DHM_v1 25m*25m",
-            "semanticRelation": "concept:dhm_v1",
-            "topConceptOf": "conceptscheme:methodez"
+            "semanticRelation": "concept:dhm_v1"
         },
         {
             "id": "concept:dhm_v1_5mx5m",
@@ -498,8 +496,7 @@
             "notation": "dhm_v1_5mx5m",
             "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen I met een resolutie van 5x5m.",
             "prefLabel": "DHM_v1 5m*5m",
-            "semanticRelation": "concept:dhm_v1",
-            "topConceptOf": "conceptscheme:methodez"
+            "semanticRelation": "concept:dhm_v1"
         },
         {
             "id": "concept:dhm_v2",
@@ -535,8 +532,7 @@
             "notation": "dhm_v2_1mx1m",
             "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II met een resolutie van 1mx1m.",
             "prefLabel": "DHM_v2 1m*1m",
-            "semanticRelation": "concept:dhm_v2",
-            "topConceptOf": "conceptscheme:methodez"
+            "semanticRelation": "concept:dhm_v2"
         },
         {
             "id": "concept:dhm_v2_5mx5m",
@@ -549,8 +545,7 @@
             "notation": "dhm_v2_5mx5m",
             "note": "De z-waarde (hoogtemeting in mTAW) werd afgelezen uit het Digitaal Hoogte Model Vlaanderen II met een resolutie van 5mx5m.",
             "prefLabel": "DHM_v2 5m*5m",
-            "semanticRelation": "concept:dhm_v2",
-            "topConceptOf": "conceptscheme:methodez"
+            "semanticRelation": "concept:dhm_v2"
         },
         {
             "id": "concept:gedigitaliseerd_in_google_earth",
@@ -567,11 +562,11 @@
             "id": "concept:gps",
             "type": "skos:Concept",
             "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps",
-            "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigatiesysteem (GNSS) met een nauwkeurigheid van 10 m.",
+            "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigatiesysteem (GNSS).",
             "inScheme": "conceptscheme:methodez",
             "notation": "gps",
             "note": [
-                "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigatiesysteem (GNSS) met een nauwkeurigheid van 10 m.",
+                "De z-waarde (hoogtemeting in mTAW) is opgemeten met behulp van een wereldwijd satellietnavigatiesysteem (GNSS).",
                 "Deze code wordt binnen DOV hoofdzakelijk gebruikt voor z-waarden opgemeten met een handheld GPS/GNSS systeem (o.a. een smartphone valt hieronder)."
             ],
             "prefLabel": "GPS",
@@ -585,13 +580,11 @@
             "inScheme": "conceptscheme:methodez",
             "narrower": [
                 "concept:gps_rtk_flepos_model_hbg03",
-                "concept:gps_rtk_flepos_model_hbg18",
-                "concept:gps_statische_fasemeting"
+                "concept:gps_rtk_flepos_model_hbg18"
             ],
             "narrowerTransitive": [
                 "concept:gps_rtk_flepos_model_hbg03",
-                "concept:gps_rtk_flepos_model_hbg18",
-                "concept:gps_statische_fasemeting"
+                "concept:gps_rtk_flepos_model_hbg18"
             ],
             "notation": "gps_rtk_flepos",
             "note": [
@@ -601,8 +594,7 @@
             "prefLabel": "GPS RTK FLEPOS",
             "semanticRelation": [
                 "concept:gps_rtk_flepos_model_hbg03",
-                "concept:gps_rtk_flepos_model_hbg18",
-                "concept:gps_statische_fasemeting"
+                "concept:gps_rtk_flepos_model_hbg18"
             ],
             "topConceptOf": "conceptscheme:methodez"
         },
@@ -620,8 +612,7 @@
                 "Deze code is specifiek bedoeld voor een z-waarde opgemeten met behulp van een RTK-GPS gebruikmakend van het FLEPOS netwerk en het NGI hoogteconversiemodel hBG03."
             ],
             "prefLabel": "GPS RTK FLEPOS (model hBG03)",
-            "semanticRelation": "concept:gps_rtk_flepos",
-            "topConceptOf": "conceptscheme:methodez"
+            "semanticRelation": "concept:gps_rtk_flepos"
         },
         {
             "id": "concept:gps_rtk_flepos_model_hbg18",
@@ -637,15 +628,12 @@
                 "Deze code is specifiek bedoeld voor een z-waarde opgemeten met behulp van een RTK-GPS gebruikmakend van het FLEPOS netwerk en het NGI hoogteconversiemodel hBG18."
             ],
             "prefLabel": "GPS RTK FLEPOS (model hBG18)",
-            "semanticRelation": "concept:gps_rtk_flepos",
-            "topConceptOf": "conceptscheme:methodez"
+            "semanticRelation": "concept:gps_rtk_flepos"
         },
         {
             "id": "concept:gps_statische_fasemeting",
             "type": "skos:Concept",
             "dc.identifier": "be.vlaanderen.bodemenondergrond.data.id.concept.methodez.gps_statische_fasemeting",
-            "broader": "concept:gps_rtk_flepos",
-            "broaderTransitive": "concept:gps_rtk_flepos",
             "definition": "De z-waarde (hoogtemeting in mTAW) is opgemeten met centimeternauwkeurige positiebepaling op basis van een wereldwijd satellietnavigatiesysteem (GNSS) en foutcorrectie met behulp van een referentieontvanger.",
             "inScheme": "conceptscheme:methodez",
             "notation": "gps_statische_fasemeting",
@@ -654,7 +642,6 @@
                 "Deze code kan gebruikt worden voor alle DGPS (en dus ook RTK) opmetingen waarbij een centimeternauwkeurigheid bereikt wordt. Voor DGPS opmetingen waarbij geen centimeternauwkeurigheid bereikt wordt, dient een andere code gebruikt te worden."
             ],
             "prefLabel": "GPS statische fasemeting",
-            "semanticRelation": "concept:gps_rtk_flepos",
             "topConceptOf": "conceptscheme:methodez"
         },
         {
@@ -711,17 +698,10 @@
                 "concept:afgeleid_van_topokaart",
                 "concept:berekend_op_basis_van_hoogteverschil_met_maaiveld",
                 "concept:dhm_v1",
-                "concept:dhm_v1_100mx100m",
-                "concept:dhm_v1_25mx25m",
-                "concept:dhm_v1_5mx5m",
                 "concept:dhm_v2",
-                "concept:dhm_v2_1mx1m",
-                "concept:dhm_v2_5mx5m",
                 "concept:gedigitaliseerd_in_google_earth",
                 "concept:gps",
                 "concept:gps_rtk_flepos",
-                "concept:gps_rtk_flepos_model_hbg03",
-                "concept:gps_rtk_flepos_model_hbg18",
                 "concept:gps_statische_fasemeting",
                 "concept:methode_onbekend",
                 "concept:topografisch_ingemeten",
